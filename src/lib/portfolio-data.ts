@@ -8,6 +8,7 @@ import digital101 from "@/assets/cert-digital-101.jpg.asset.json";
 import excelr from "@/assets/cert-excelr.jpg.asset.json";
 import aivariant from "@/assets/cert-aivariant.jpg.asset.json";
 import codtech from "@/assets/cert-codtech.jpg.asset.json";
+import resume from "@/assets/resume.pdf.asset.json";
 
 export type Media = {
   src: string;
@@ -28,7 +29,7 @@ export const profile = {
   /** Set to the GitHub profile URL once it is provided. */
   github: null as string | null,
   /** Set to the resume PDF URL once the final resume is uploaded. */
-  resumeUrl: null as string | null,
+  resumeUrl: resume.url as string | null,
   /** Set to the profile photo URL once it is provided. */
   photo: null as string | null,
 };
